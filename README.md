@@ -12,3 +12,18 @@
 - never include symbols like checkmarks or other decorative characters in code output
 
 - for every project, make sure all references and local to the project directory. Do not link to external directories. All linking should be to references within the local directory and should be relative paths. 
+
+- Current analysis files are organized into functional directories (scripts/, results/, docs/, logs/) 
+
+**Details:**
+- **scripts/** - Contains all analysis scripts and installation scripts
+- **results/** - Contains all analysis outputs, CSVs, PDFs, and visualizations
+- **docs/** - Contains all documentation including README, CHANGELOG, and analysis summaries
+- **logs/** - Contains execution logs from analysis runs
+- **archive/** - Contains files older than 2 days, organized by date of creation
+
+
+**Rationale:**
+- Keeps working directory clean and focused on current analysis
+- Preserves all historical work for reproducibility
+- Separates concerns: code, results, docs, and archives
